@@ -1,0 +1,24 @@
+<%- include(`partials/header`) %>
+
+    <div class="jumbotron text-center">
+
+        <div class="container">
+            <i class="fas fa-key fa-6x"></i>
+            <h1>secrets</h1>
+            <p class="secret-text">Dont keep your secrets,share them anonymously! </p>
+
+
+            <form action="/submit" method="POST">
+                   <div class="form-group">
+
+                    <input type="text" class="form-contro text-center" name="secret" placeholder="what's your secret?">
+
+
+                   </div> 
+                   <button type="submit" class="btn btn-dark">Submit</button>
+            </form>
+
+            </div>
+            </div>
+
+            <%- include(`partials/footer`) %>
